@@ -1,9 +1,0 @@
-@import url('https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Nunito:wght@300;400;500;600;700&display=swap');
-*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
-:root{--green:#3A7D44;--green-l:#5BA367;--green-soft:rgba(58,125,68,0.06);--sage:#E8F0E4;--cream:#FAFDF8;--white:#FFFFFF;--dark:#1D3320;--text:#4A6B4D;--text-l:#7A9E7D;--shadow:0 2px 16px rgba(29,51,32,0.06);--shadow-h:0 6px 24px rgba(58,125,68,0.1)}
-html{scroll-behavior:smooth}
-body{font-family:'Nunito',sans-serif;background:var(--cream);color:var(--text);overflow-x:hidden;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:'Lora',serif;color:var(--dark)}
-a{text-decoration:none;color:inherit}
-.sp{padding:80px 24px}
-.mx{max-width:1000px;margin:0 auto}
